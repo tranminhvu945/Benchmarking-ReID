@@ -89,10 +89,14 @@ CUDA_VISIBLE_DEVICES=0 python tools/train_net.py \
 If you find this repository useful, please cite:
 
 ```bibtex
-@inproceedings{tran2026benchmarking,
-  title     = {Benchmarking UAV-based Vehicle Re-Identification under Simulated Weather Conditions},
-  author    = {Tran, Vu Minh and Nguyen, Khang},
-  booktitle = {Proceedings of the International Conference on Multimedia Analysis and Pattern Recognition},
-  year      = {2026}
+@INPROCEEDINGS{tran2026benchmarking,
+  author={Tran, Vu Minh and Nguyen, Khang},
+  booktitle={2026 International Conference on Multimedia Analysis and Pattern Recognition (MAPR)}, 
+  title={Benchmarking UAV-based Vehicle Re-Identification under Simulated Weather Conditions}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={79-84},
+  doi={10.1109/MAPR72750.2026.11685787}
 }
 ```
