@@ -1,5 +1,10 @@
 # [MAPR 2026] Benchmarking UAV-based Vehicle Re-Identification under Simulated Weather Conditions
 
+<p align="center">
+  <a href="https://arxiv.org/abs/2607.10583"><img src="https://img.shields.io/badge/arXiv-2607.10583-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://doi.org/10.1109/MAPR72750.2026.11685787"><img src="https://img.shields.io/badge/MAPR-2026-blue.svg" alt="MAPR2026"></a>
+</p>
+
 ## Overview
 
 This repository benchmarks UAV-based vehicle re-identification under simulated adverse weather conditions. We evaluate three representative ReID methods on VRU and UAV-VeID under clean, foggy, and rainy settings.
